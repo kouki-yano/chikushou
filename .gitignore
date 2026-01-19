@@ -1,0 +1,63 @@
+# ======================
+# OS / Editor
+# ======================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ======================
+# Environment
+# ======================
+.env
+.env.*
+!.env.example
+
+# ======================
+# Node / Frontend
+# ======================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ======================
+# Build files
+# ======================
+dist/
+build/
+.cache/
+
+# ======================
+# Logs
+# ======================
+logs/
+*.log
+
+# ======================
+# WordPress
+# ======================
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backups/
+wp-content/ai1wm-backups/
+
+# プラグイン・テーマをGit管理しない場合
+wp-content/plugins/
+wp-content/themes/
+
+# ======================
+# Database
+# ======================
+*.sql
+*.sqlite
+
+# ======================
+# Others
+# ======================
+coverage/
+.tmp/
+temp/
