@@ -1,3 +1,1 @@
 # chikushou
-# chikushou
-# chikushou
